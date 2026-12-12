@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-xai-toolkit"
+version = "0.1.0"
+description = "Explainable AI helpers for clinical machine learning"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nikunj Sharma" }]
+dependencies = [
+    "scikit-learn>=1.3",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "shap>=0.44",
+    "matplotlib>=3.7",
+]
+
+[tool.setuptools.packages.find]
+include = ["clinical_xai*"]
+
+[project.urls]
+Homepage = "https://github.com/sharmanikunj2103/clinical-xai-toolkit"
