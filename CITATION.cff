@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Clinical XAI Toolkit"
+abstract: "Small, reusable explainable AI helpers for clinical machine learning, with fairness checks and calibration checks."
+type: software
+authors:
+  - family-names: "Sharma"
+    given-names: "Nikunj"
+    orcid: "https://orcid.org/0009-0008-2637-1236"
+repository-code: "https://github.com/sharmanikunj2103/clinical-xai-toolkit"
+license: MIT
+version: "0.1.0"
+keywords:
+  - explainable AI
+  - clinical machine learning
+  - fairness
+  - calibration
+references:
+  - type: conference-paper
+    title: "Predicting Heart Disease with Machine Learning: A Comparative Analysis of Multiple Models"
+    doi: "10.1109/ICERECT65215.2025.11379737"
+  - type: conference-paper
+    title: "Enhanced Prediction of Liver Disease Using Machine Learning: A Comparative Analysis"
+    doi: "10.1109/GITCON65266.2025.11379826"
